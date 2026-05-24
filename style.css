@@ -1,0 +1,37 @@
+body {
+  background-color: #0b0e2e;
+  color: #1e3af0;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.kotak-jam {
+  background-color: #1a1f3c;
+  padding: 30px 50px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px #c1ea3c;
+  text-align: center;
+}
+
+#tanggal {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #e0e0e0;
+}
+
+#jam {
+  font-size: 60px;
+  font-weight: bold;
+  color: #b67816;
+}
+
+.kedip {
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
